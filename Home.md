@@ -15,6 +15,7 @@ Until we have a website or better place, this wiki will hold useful information 
 
 - [GriefDefender](https://github.com/bloodmc/GriefDefender/wiki/)
 - [Towny](https://github.com/TownyAdvanced/Towny/wiki/)
+- [LuckPerms](https://github.com/lucko/LuckPerms/wiki)
 - [VentureChat](https://github.com/Tapiture/venturechat/wiki)
 - [DynMap](https://github.com/webbukkit/dynmap/wiki)
 
