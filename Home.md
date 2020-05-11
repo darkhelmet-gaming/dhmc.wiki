@@ -1,0 +1,55 @@
+Welcome to the dhmc docs!
+
+Until we have a website or better place, this wiki will hold useful information and common references for all players!
+
+## Links
+
+- [http://darkhelmet.network:8123/](World Map)
+- [DHMC Website](http://darkhelmet.network) (Temporary placeholder)
+
+## Tutorials
+
+- [How to claim land with GriefDefender](https://www.youtube.com/watch?v=VDsjXB-BaE0)
+
+## Plugin Wikis
+
+- [GriefDefender](https://github.com/bloodmc/GriefDefender/wiki/)
+- [Towny](https://github.com/TownyAdvanced/Towny/wiki/)
+- [VentureChat](https://github.com/Tapiture/venturechat/wiki)
+- [DynMap](https://github.com/webbukkit/dynmap/wiki)
+
+## References
+
+- [Minecraft Color Codes](https://minecraft.gamepedia.com/Formatting_codes)
+
+# Useful Commands
+
+## GriefDefender
+
+- `/gd trust [player]` - Trust a player in a claim.
+- `/cf` - Open the "UI" to view/set flags inside a claim.
+
+#@ Create a Player Warp
+
+/pwarp set [name]
+
+## Nicks
+
+*Note: donors only, see discord*
+
+- `/nick [newname]` - Set a new display name for yourself
+
+## Name Tags
+
+*Note: donors only, see discord*
+
+- `/nte player <name> prefix '&eAWESOME '` - Add a prefix
+- `/nte player <name> suffix '&e:P '` - Add a suffix
+
+## Color Codes
+
+If your rank/donor tier allows, here's how to use colors on signs, nicknames, nametags, or chat.
+
+Look up [color code](https://minecraft.gamepedia.com/Formatting_codes). For example white is "§f". To use this in-game, replace it with an ampersand instead. So "&f" is white. Place these **before** the text to be colored.
+
+Format codes work the same way.
