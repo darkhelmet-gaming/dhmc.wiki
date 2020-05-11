@@ -4,7 +4,7 @@ Until we have a website or better place, this wiki will hold useful information 
 
 ## Links
 
-- [http://darkhelmet.network:8123/](World Map)
+- World Map: http://darkhelmet.network:8123/
 - [DHMC Website](http://darkhelmet.network) (Temporary placeholder)
 
 ## Tutorials
@@ -29,7 +29,7 @@ Until we have a website or better place, this wiki will hold useful information 
 - `/gd trust [player]` - Trust a player in a claim.
 - `/cf` - Open the "UI" to view/set flags inside a claim.
 
-#@ Create a Player Warp
+## Create a Player Warp
 
 /pwarp set [name]
 
