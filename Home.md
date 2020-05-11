@@ -18,6 +18,7 @@ Until we have a website or better place, this wiki will hold useful information 
 - [LuckPerms](https://github.com/lucko/LuckPerms/wiki)
 - [VentureChat](https://github.com/Tapiture/venturechat/wiki)
 - [DynMap](https://github.com/webbukkit/dynmap/wiki)
+- [Prism](https://github.com/AddstarMC/Prism-Bukkit/wiki)
 
 ## References
 
