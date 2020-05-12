@@ -19,6 +19,7 @@ Until we have a website or better place, this wiki will hold useful information 
 - [VentureChat](https://github.com/Tapiture/venturechat/wiki)
 - [DynMap](https://github.com/webbukkit/dynmap/wiki)
 - [Prism](https://github.com/AddstarMC/Prism-Bukkit/wiki)
+- [mcMMO](https://mcmmo.org/wiki/Main_Page)
 
 ## References
 
