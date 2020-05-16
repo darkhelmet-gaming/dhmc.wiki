@@ -28,14 +28,21 @@ Until we have a website or better place, this wiki will hold useful information 
 
 # Useful Commands
 
+## Warps
+
+- `/warp r` - Resource world. Gather resources. Never build.
+- `/warp c` - Crafty's. Buy or sell certain items.
+- `/warp end` - Warp to the end.
+
+## Player Warps
+
+- `/pwarps` - View and click to warp to player-create spots like shops, farms, etc.
+- `/pwarp set <name>` Set a new player warp.
+
 ## GriefDefender
 
 - `/gd trust [player]` - Trust a player in a claim.
 - `/cf` - Open the "UI" to view/set flags inside a claim.
-
-## Create a Player Warp
-
-/pwarp set [name]
 
 ## Nicks
 
