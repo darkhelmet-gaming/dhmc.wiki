@@ -6,6 +6,7 @@ Until we have a website or better place, this wiki will hold useful information 
 
 - World Map: http://darkhelmet.network:8123/
 - [DHMC Website](http://darkhelmet.network) (Temporary placeholder)
+- [YouTube Playlist](https://www.youtube.com/playlist?list=PLTNYL0p2VFZMxOSFhohSvWmnx3Lhc81Wm)
 
 ## Tutorials
 
