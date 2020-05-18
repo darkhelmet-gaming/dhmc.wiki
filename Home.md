@@ -38,6 +38,7 @@ Until we have a website or better place, this wiki will hold useful information 
 
 - `/pwarps` - View and click to warp to player-create spots like shops, farms, etc.
 - `/pwarp set <name>` Set a new player warp.
+- `/pwarp setitem <name>` - Sets the item icon for the named pwarp
 
 ## GriefDefender
 
