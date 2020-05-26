@@ -25,24 +25,3 @@ Until we have a website or better place, this wiki will hold useful information 
 ## References
 
 - [Minecraft Color Codes](https://minecraft.gamepedia.com/Formatting_codes)
-
-## Nicks
-
-*Note: donors only, see discord*
-
-- `/nick [newname]` - Set a new display name for yourself
-
-## Name Tags
-
-*Note: donors only, see discord*
-
-- `/nte player <name> prefix '&eAWESOME '` - Add a prefix
-- `/nte player <name> suffix '&e:P '` - Add a suffix
-
-## Color Codes
-
-If your rank/donor tier allows, here's how to use colors on signs, nicknames, nametags, or chat.
-
-Look up [color code](https://minecraft.gamepedia.com/Formatting_codes). For example white is "§f". To use this in-game, replace it with an ampersand instead. So "&f" is white. Place these **before** the text to be colored.
-
-Format codes work the same way.
