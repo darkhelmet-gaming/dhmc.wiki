@@ -28,11 +28,11 @@ Until we have a website or better place, this wiki will hold useful information 
 
 ## Photo Albums
 
-[2020 Photos](https://photos.app.goo.gl/nWtVYD7tg3qczqFn8)
-[2019 Photos](https://photos.app.goo.gl/e7UaQqZdviEtm5Ce8)
-[2016 Photos](https://photos.app.goo.gl/kHurio74kfMgY56YA)
-[2015 Photos](https://photos.app.goo.gl/g8uUp7AynbmVx9Vt9)
-[2014 Photos](https://photos.app.goo.gl/atYdgVbzxj9X6GF17)
-[2013 Photos](https://photos.app.goo.gl/zwQrETgaRLKmzEtN9)
-[2012 Photos](https://photos.app.goo.gl/Ph8oaS5MSsBvbwmEA)
-[2011 Photos](https://photos.app.goo.gl/WaYgTycb1Z6vBTxm9)
+- [2020 Photos](https://photos.app.goo.gl/nWtVYD7tg3qczqFn8)
+- [2019 Photos](https://photos.app.goo.gl/e7UaQqZdviEtm5Ce8)
+- [2016 Photos](https://photos.app.goo.gl/kHurio74kfMgY56YA)
+- [2015 Photos](https://photos.app.goo.gl/g8uUp7AynbmVx9Vt9)
+- [2014 Photos](https://photos.app.goo.gl/atYdgVbzxj9X6GF17)
+- [2013 Photos](https://photos.app.goo.gl/zwQrETgaRLKmzEtN9)
+- [2012 Photos](https://photos.app.goo.gl/Ph8oaS5MSsBvbwmEA)
+- [2011 Photos](https://photos.app.goo.gl/WaYgTycb1Z6vBTxm9)
