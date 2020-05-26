@@ -36,3 +36,7 @@
 ## Lottery
 
 - `/lot buy [ticket amount]` - Buy x lottery tickets ($100 each, max 10)
+
+## Misc
+
+- `/pack` - Compress "storeable" items in your inv, like ingots into blocks.
