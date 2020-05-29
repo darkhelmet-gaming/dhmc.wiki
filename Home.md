@@ -12,10 +12,11 @@ Until we have a website or better place, this wiki will hold useful information 
 
 - [How to claim land with GriefDefender](https://www.youtube.com/watch?v=VDsjXB-BaE0)
 
-## Plugin Wikis
+## Plugin Wikis/Info
 
 - [GriefDefender](https://github.com/bloodmc/GriefDefender/wiki/)
 - [Towny](https://github.com/TownyAdvanced/Towny/wiki/)
+- [Player Warps](https://www.spigotmc.org/resources/%E2%AD%90-player-warps-%E2%AD%90-%E2%9E%A2-let-your-players-set-warps-1-8-1-15-2.66692/)
 - [LuckPerms](https://github.com/lucko/LuckPerms/wiki)
 - [VentureChat](https://www.spigotmc.org/wiki/venturechat-wiki/)
 - [DynMap](https://github.com/webbukkit/dynmap/wiki)
