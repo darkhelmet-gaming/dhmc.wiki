@@ -20,9 +20,9 @@
 
 ## Player Warps
 
-- `/pwarps` - View and click items to warp to player-created spots like shops, farms, etc.
-- `/pwarp set <name>` - Set a new player warp.
-- `/pwarp setitem <name>` - Sets the item icon for the named pwarp
+- `/pw` - View and click items to warp to player-created spots like shops, farms, etc.
+- `/pw set <warp name>` - Set a new player warp.
+- `/pw icon set <warp name>` - Sets the item icon for the named pwarp
 
 ## GriefDefender
 
