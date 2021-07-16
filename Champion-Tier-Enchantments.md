@@ -1,3 +1,4 @@
+# Enchantments
 
 | Enchantment | Description | Items | Tier |
 | --- | --- |
