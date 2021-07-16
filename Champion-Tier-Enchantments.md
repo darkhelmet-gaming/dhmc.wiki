@@ -1,6 +1,7 @@
+
 | Enchantment | Description | Items | Tier |
 | --- | --- |
-| Artifact Enchants  | Items emit particles in the style of the enchantment | Tools/Armor | Tier 1 |
+| Artifact Enchants | Items emit particles in the style of the enchantment | Tools/Armor | Tier 1 |
 | Arborist | Get more sticks, apples, and saplings from leaves. | Axes + Shears | Tier 2 |
 | Butchering | Increases damage against passive mobs | Swords + Axes | Tier 2 |
 | Fire Affinity | Increases damage dealt when on fire | Swords | Tier 3 |
