@@ -26,5 +26,5 @@
 | Replenish | Automatically replants crops | Hoes | Tier 12 |
 | Stamina | Decreases hunger loss while sprinting | Boots | Tier 13 |
 | Frenzy | Gives strength after killing an entity | Swords | Tier 13 |
-| Freerunner | Chance to ignore fall damage | Tier 14 |
+| Freerunner | Chance to ignore fall damage | Boots | Tier 14 |
 | Impact | Small chance to deal extreme damage | Tridents | Tier 14 |
