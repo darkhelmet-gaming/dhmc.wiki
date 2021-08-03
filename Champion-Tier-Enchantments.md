@@ -28,3 +28,17 @@
 | Frenzy | Gives strength after killing an entity | Swords | Tier 13 |
 | Freerunner | Chance to ignore fall damage | Boots | Tier 14 |
 | Impact | Small chance to deal extreme damage | Tridents | Tier 14 |
+| Hook | Pulls entities towards you | Bows | Tier 15 |
+| Oxygenate | Gain oxygen when breaking blocks underwater | Tools | Tier 16 |
+| Sickening | Chance of nauseating your opponent | Bows/Crossbows | Tier 17 |
+| Frozen | Chance to give your attacker slowness | Armor | Tier 17 |
+| Rapid | Increases bow pull speed | Bows | Tier 18 |
+| Optics | Increases damage when further from target | Bows | Tier 18 |
+| Atmospheric | Increases trident damage when you are in air | Tridents | Tier 21 |
+| Magnetic | Items and XP go towards you | Boots | Tier 23 |
+| Aversion | Prevents angering endermen by looking at them | Helmets | Tier 24 |
+| Sating | Reduces hunger loss | Helmets | Tier 28 |
+
+
+
+
