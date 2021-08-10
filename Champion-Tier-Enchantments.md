@@ -38,6 +38,7 @@
 | Optics | Increases damage when further from target | Bows | Tier 18 | Yes |
 | Atmospheric | Increases trident damage when you are in air | Tridents | Tier 21 | No |
 | Magnetic | Items and XP go towards you | Boots | Tier 23 | No |
+| Parasitic| Heals a portion of damage dealt | Brows/Crossbows| Tier 26 | No |
 | Sating | Reduces hunger loss | Helmets | Tier 28 | No |
 
 
