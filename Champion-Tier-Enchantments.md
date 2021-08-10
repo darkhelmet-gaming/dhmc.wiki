@@ -3,7 +3,7 @@
 *Note:* Some enchants are sold by librarians.
 
 | Enchantment | Description | Items | Tier | Sold by Librarian? |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Artifact Enchants | Items emit particles in the style of the enchantment | Tools/Armor | Tier 1 | Yes |
 | Arborist | Get more sticks, apples, and saplings from leaves. | Axes + Shears | Tier 2 | Yes |
 | Butchering | Increases damage against passive mobs | Swords + Axes | Tier 2 | Yes |
