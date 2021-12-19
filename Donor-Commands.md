@@ -31,6 +31,4 @@ Hex colors in chat are currently disabled but coming back soon, as we recently r
 
 If you see players with **gradients** in their nicks, they've done that by choosing a color for each letter. It's harder to make a gradient with shorter names.
 
-Here's a [good resource](http://www.perbang.dk/rgbgradient/) for building a gradient and choosing the right number of "steps". Enter the number of characters in your name in the "steps" box, build a gradient you like, and then color each letter.
-
-For example: `/nick &#ffffffv&#eeeeeei&#dededev&#cdcdcde&#bdbdbdn&#acacaco&#9c9c9ci&#8c8c8cr`
+Here's a [a color-code/command generator](https://codepen.io/helion3/full/PoppBzo) for building a gradient.
