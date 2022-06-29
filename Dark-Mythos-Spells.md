@@ -20,4 +20,4 @@ Used on a *hostile* mob (except wither/enderdragon) to get its spawn egg. **Will
 
 **Crafting**: Anywhere in a crafting table use: any enchanted book, 1 dragon breath, 1 egg
 
-Makes 4.
+Makes 1.
